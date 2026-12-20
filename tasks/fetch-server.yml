@@ -8,7 +8,7 @@
 
 - name: Find Version of "latest"
   set_fact:
-    minecraft_version: "{{ version_manifest.latest.release }}"
+    minecraft_version: "{{ version_manifest.json.latest.release }}"
   when: minecraft.version == "latest"
 
 - name: Set Version
